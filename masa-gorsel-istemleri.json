@@ -1,0 +1,53 @@
+{
+  "tool": "Built-in image_gen",
+  "backgroundPromptSuffix": "Each background prompt appends: Continuity reference is specifically video N's final frame. N is 2, 3 or 4 respectively.",
+  "backgroundPrompt": "EDIT TARGET: the attached real last frame from the user's video. Produce a premium professional 3D animated-film laboratory tabletop CLOSE-UP plate, 16:9 landscape. Preserve the EXACT grey bench, dark charcoal experiment mat, cool blue cabinet materials, soft window light, and the original Hakan/Bilge lab look. Camera has dolly-pushed toward the experiment mat and tilted DOWN moderately (about 35 degrees) from the video's frontal view: still a cinematic oblique perspective, NEVER vertical overhead, NEVER orthographic. The whole frame is now mostly the SAME tabletop and mat. The mat is a very large dark charcoal trapezoid filling x5%..95%, y15%..95%; rear edge slightly narrower than front; center calm and uniform. Preserve a narrow grey table rim bottom, blue cabinetry blurred in a very thin upper strip, and only very small cropped portions of the children's sleeves/hands at extreme upper corners if necessary. REMOVE the mirrors, light projector, star stand, loose white paper and power cable from this plate completely; these will be interactive transparent sprites added separately. NO baked optical equipment anywhere, NO symbols, NO light rays, NO labels, NO text, NO UI, NO extra props or décor on the mat. It must look like the same real physical scene after approaching the table, with excellent tactile 3D materials, beautiful lighting, clean sharp geometry. No tall background or prominent children; tabletop fills the frame. This is a functional continuous-shot game background plate, not a diagram.",
+  "spritePrompts": [
+    [
+      "masa-ayna.png",
+      "Create ONE isolated 3D GAME SPRITE: an upright small rectangular laboratory mirror with slim cobalt blue frame, rounded rectangular silver glass, two small silver side pivot knobs and a cobalt blue circular pedestal base. Match EXACT object design and professional animated-film materials of the attached video frame. Mirror seen in THREE-QUARTER FRONT VIEW, camera elevated about 35 degrees above tabletop. Entire mirror and pedestal visible. Mirror faces slightly left to reflect an optical ray, silver glass with soft neutral reflection, no scenery or people reflected. Ground contact implied by soft shading ONLY on the object, no opaque ground. One centered object, generous padding. GENUINELY TRANSPARENT background. No text, symbols, borders, duplicate objects or UI."
+    ],
+    [
+      "masa-kaynak.png",
+      "Create ONE isolated 3D GAME SPRITE matching the attached video's grey tabletop laboratory light projector. Small pale-grey and charcoal rectangular light source with three horizontal black vents, a black toggle switch on its front, mounted on a short dark metal base. Three-quarter FRONT/RIGHT view at camera elevation35degrees: the lens on its RIGHT side points horizontally to the RIGHT and glows gently warm cream. Professional premium 3D animated-film rendering, correct perspective to sit on a table viewed slightly from above. Entire object visible, single object centered, transparent surrounding background, no cast opaque ground, no cable, no text or UI."
+    ],
+    [
+      "masa-yildiz.png",
+      "Create ONE isolated 3D GAME SPRITE of the EXACT white five-point star target on a slender silver vertical rod with a small flat circular silver pedestal base in attached laboratory video. Three-quarter front view at camera elevated35degrees. Professional premium 3D animated film materials, same ivory white star, brushed metal stem and base. Entire object visible. No glow, no rays, no faces, no text, no duplicate. Centered isolated object with generous padding on genuinely TRANSPARENT background, no opaque floor."
+    ],
+    [
+      "surukle-isareti.png",
+      "Create one simple elegant 3D educational interaction cue on a genuinely TRANSPARENT background: a white gloved cartoon hand with index finger and thumb poised to drag a small cobalt-blue mirror icon toward a thin warm golden curved arrow pointing right, ending at a subtle golden outlined oval destination. Wide horizontal composition, cinematic soft 3D materials, child friendly, clean silhouette, about 3:1 overall composition centered in a landscape canvas. Match high-end 3D children's laboratory game. NO TEXT, NO letters, NO numbers, NO UI panel, NO opaque backdrop. This is a pictogram shown small at bottom of a game scene."
+    ]
+  ],
+  "files": [
+    [
+      "masa-gorev1.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-477f7580-ac92-4163-a574-792534802472.png"
+    ],
+    [
+      "masa-gorev2.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-2f3f01e1-f9cc-4151-8cec-d752e852355e.png"
+    ],
+    [
+      "masa-gorev3.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-a3f44fab-d84f-4d2e-85d6-b121c071d820.png"
+    ],
+    [
+      "masa-ayna.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-5995816b-5346-4239-b6cc-2d991b648d19.png"
+    ],
+    [
+      "masa-kaynak.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-67792f16-9c2c-4c9b-8b8a-7eecdbede684.png"
+    ],
+    [
+      "masa-yildiz.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-06eedd84-04a5-40a0-aadb-4a9419d7a3d2.png"
+    ],
+    [
+      "surukle-isareti.png",
+      "C:\\Users\\bt\\.codex\\generated_images\\01a216a3-66b6-79d3-9f67-4c40711e3810\\exec-632aea81-dedd-44c6-872f-68ae3df3eb71.png"
+    ]
+  ]
+}

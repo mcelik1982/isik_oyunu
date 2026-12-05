@@ -1,6 +1,0 @@
-{
-  "mode": "built-in image_gen",
-  "prompt": "Create a premium professional 3D animated educational science laboratory optical workbench background seen from EXACT ORTHOGRAPHIC TOP DOWN, camera vertical 90 degrees straight above. Reference image is style and materials only: keep its dark charcoal fine-textured rectangular optical mat with subtle edge stitching on a cool light gray laboratory table, blue-gray laboratory palette, warm soft light from upper left. Landscape 16:9. Entire image is the flat tabletop; a large charcoal mat inset 4% on all sides fills 92% width and 90% height. Empty clean spacious playing surface, very subtle material texture, photorealistic high-end 3D animation render with soft ambient light, crisp detail, NO equipment, NO mirrors, NO star, NO light box, NO children, NO hands, NO text, NO numbers, NO diagrams, NO arrows, NO beams, NO interface. No perspective foreshortening, no room walls, no horizon. This is a game background onto which movable exact scientific instruments will be rendered.",
-  "reference": "files/video4-son-kare.png",
-  "output": "files/masa-ustten-v4.png"
-}
